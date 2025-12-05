@@ -1,0 +1,42 @@
+Nguồn: Phạm Mạnh Lân, Căn cước: 018529123125, ngày sinh 19/06/2004
+
+Prompt Engineering 
+
+-	Là kỹ thuật tạo câu lệnh giúp tinh chỉnh, thiết kế và tối ưu hóa đầu vào các câu lệnh đầu vào (prompt) để LLM tạo ra kết quả đầu ra chính xác, chất lượng cao và phù hợp với mong muốn.
+Cấu trúc prompt: role + context + instruction
+Role: vai trò
+Gán cho AI một role với mục đích kích hoạt một tập hợp kiến thức, phong cách, tư duy cụ thể
+Ví dụ: “Bạn hãy trở thành chuyên gia trong lĩnh vực Ai…”
+Context: Bối cảnh
+Cung cấp Context, mục tiêu, đối tượng hay bất kì thông tin liên quan nào để AI có thể biết thông tin nền. Context càng phong phú, kết quả càng chính xác.
+Ví dụ: “Hãy nói về Prompt Engineering  cho người mới bắt đầu học AI”
+Instruction: Chỉ thị
+○Đây là động từ, là mệnh lệnh, là nhiệm vụ cụ thể. Chỉ thị cần phải rõ ràng, trực tiếp và không mơ hồ. Nếu có nhiều bước, hãy liệt kê chúng.
+○Ví dụ: “Hãy cho ví dụ về cấu trúc prompt: role + context + instruction”
+
+Ví dụ sử dụng cấu trúc:
+Bạn hãy trở thành một chuyên gia về AI cao cấp. Giờ hãy nói về Prompt Engineering cho sinh viên IT mới bắt đầu học và cho ví dụ một với cấu trúc prompt: role + context + instruction.
+
+*Zero-shot, few-shot prompt
+
+Zero-shot: Đưa ra một yêu cầu mà không cần cung cấp bất kỳ ví dụ mẫu nào.
+Ví dụ: “Viết thông tin của 5 sinh viên”
+Few-shot prompt: Cung cấp cho AI một vài (few) ví dụ (shots) để AI học theo cấu trúc và logic của người dùng.
+Ví dụ: 
+“Mã sinh viên:T102025, Họ"Nguyễn Văn", Tên"Diệm", Tuổi"20", Khóa"W36"
+ Mã sinh viên:T102036, Họ"Lê Thị", Tên"Liêm", Tuổi"21", Khóa"W37"
+ thêm 1 sinh viên mới.”
+→ Phải có fomat (dạy AI bằng ví dụ trước) sau đó ra lệnh để AI thực hiện, áp dụng.
+
+* Prompt cho Chat Completion API
+
+Chat Completion API là API của OpenAI dùng cho mô hình kiểu hội thoại (chat-based), hoạt động theo dạng cuộc trò chuyện có nhiều vai trò: system, user, assistant.
+
+* Thường nằm trong một cấu trúc dữ liệu như file code, file JSON không phải gõ trên hộp chat.
+
+Cấu trúc Prompt trong Chat Completion API:
+ 
+Role	Ý nghĩa	Ví dụ
+system	Định nghĩa role, context, instruction của model	“Bạn là một trợ lý AI chuyên giải thích khái niệm khoa học cho học sinh..”
+user	Tin nhắn của người dùng	“Người dùng là học sinh trung học đang học môn vật lý.”
+assistant	(Tùy chọn) Tin nhắn trước đó của mô hình để giữ ngữ cảnh	“Giải thích ngắn gọn, dễ hiểu, dùng tiếng Việt và ví dụ minh họa ngắn.”
